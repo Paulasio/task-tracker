@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Task Created</title></head>
+<body>
+<h2>Task Created Successfully</h2>
+<table>
+    <tr><th>ID</th><td th:text="${task.id}"></td></tr>
+    <tr><th>Title</th><td th:text="${task.title}"></td></tr>
+    <tr><th>Status</th><td th:text="${task.status}"></td></tr>
+    <tr><th>Due</th><td th:text="${task.dueAt}"></td></tr>
+</table>
+<a th:href="@{/tasks/new}">Create another task</a>
+</body>
+</html>
